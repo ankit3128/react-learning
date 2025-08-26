@@ -1,0 +1,12 @@
+.old-Price{
+    text-decoration: line-through;
+}
+.new-Price{
+    font-weight: bolder;
+}
+.par{
+    background-color: blueviolet;
+    height: 40px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
