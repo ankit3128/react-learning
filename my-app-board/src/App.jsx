@@ -1,17 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import LudoBoard from './ludoBoard'
-import TodoList from './todolist'
 import './App.css'
+import CommentsForm from './comment'
+import Counter from './Counter'
+import Joker from './joker'
+import Comment from './CommentsShow'   // if file is CommentsShow.jsx
 
 function App() {
-  
-
   return (
     <>
-   <TodoList/>
-     
+    {/* <CommentsForm/>
+ <Comment/> */}
+ {/* < Counter/> */}
+ < Joker/>
     </>
   )
 }
